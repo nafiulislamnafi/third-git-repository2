@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advance selector tags</title>
+    <!-- tag selector  -->
+    <!-- p{ } -->
+    <!-- class selector  -->
+    <!-- .class {} -->
+    <!-- id selector  -->
+    <!-- #id {} -->
+
+    <style>
+      ol,
+      ul,
+      h2 {
+        background-color: rgb(236, 178, 187);
+      }
+      .green {
+        color: green;
+      }
+      .special {
+        color: blue;
+      }
+
+      .bold {
+        font-size: larger;
+        font-weight: 900;
+      }
+
+      article {
+        background-color: chocolate;
+      }
+      article > p {
+        color: blue;
+      }
+      .red {
+        color: red;
+      }
+/* double class in togeather  */
+      .green.bold { color: brown;}
+    </style>
+  </head>
+  <body>
+    <h2>Paragraph</h2>
+    <h2 clas="special">Paragraph</h2>
+    <h2>Paragraph</h2>
+    <p>This is a paragraph outside of the article</p>
+
+    <ul>
+      <li>item 1</li>
+      <li>item 2</li>
+
+      <!-- more class in one line  -->
+      <li class="red bold">item 3</li>
+
+      <li>item 4</li>
+      <li class="green">item 5</li>
+      <li>item 6</li>
+    </ul>
+    <ol>
+      <li>item 1</li>
+      <!-- combines double class  -->
+      <li class="green bold">item 2</li>
+      <li>item 3</li>
+      <li>item 4</li>
+      <li>item 5</li>
+      <li>item 6</li>
+    </ol>
+
+    <article>
+      <h3>this is heading</h3>
+
+      <p>This is paragraph</p>
+      <p>this is second paragraph</p>
+
+      <div>
+        <p>this is simple paragrah inside the dicx</p>
+        <p>this is simple paragrah inside the dicx</p>
+        <p>this is simple paragrah inside the dicx</p>
+      </div>
+    </article>
+  </body>
+</html>
