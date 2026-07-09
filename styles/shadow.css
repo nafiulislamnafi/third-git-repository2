@@ -1,0 +1,15 @@
+.block {
+  background-color: #d48484;
+  width: 400px;
+  margin: 50px;
+  box-shadow: 5px 5px 10px rgb(55, 77, 24);
+}
+#header{
+    background-color: #f56464;
+    background-image: url('rottenmango.avif');
+    height: 200px;px; 
+    background-repeat: no-repeat; 
+    /* background-size: cover; */
+    background-position: top center;
+    
+}
